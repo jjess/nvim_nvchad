@@ -14,11 +14,24 @@ M.base46 = {
 	-- },
 }
 
--- M.nvdash = { load_on_startup = true }
--- M.ui = {
---       tabufline = {
---          lazyload = false
---      }
--- }
+M.nvdash = { 
+    load_on_startup = true ,
+    buttons = {
+      { txt = "   Find File", keys = "Spc f f", cmd = "Telescope find_files" },
+      { txt = "   Recent Files", keys = "Spc f o", cmd = "Telescope oldfiles" },
+      { txt = "   Find Word", keys = "Spc f w", cmd = "Telescope live_grep" },
+      { txt = "   Restore Session", keys = "Spc q s", cmd = "lua require('persistence').load()" },
+      { txt = "   Mappings", keys = "Spc c h", cmd = "NvCheatsheet" },
+
+      { txt = "─", hl = "NvDashFooter", no_gap = true, rep = true },
+    },
+
+}
+
+M.ui = {
+      tabufline = {
+         lazyload = false
+     }
+}
 
 return M
