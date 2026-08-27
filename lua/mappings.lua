@@ -137,3 +137,12 @@ map("n", "<leader>fd", function()
     cwd = vim.fn.input("Directory: ", vim.fn.getcwd() .. "/", "dir"),
   })
 end, { desc = "Find files from directory" })
+
+
+-- ============================================
+-- vim-tmux-navigator
+-- ============================================
+map("n", "<S-C-Left>", "<cmd> TmuxNavigateLeft<CR>", { desc = "TMUX window left" })
+map("n", "<S-C-Right>", "<cmd> TmuxNavigateRight<CR>", { desc = "TMUX window right" })
+map("n", "<S-C-Down>", "<cmd> TmuxNavigateDown<CR>", { desc = "TMUX window down" })
+map("n", "<S-C-Up>", "<cmd> TmuxNavigateUp<CR>", { desc = "TMUX window up" })
